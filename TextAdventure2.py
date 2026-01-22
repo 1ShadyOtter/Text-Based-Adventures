@@ -1,3 +1,6 @@
+# Todo: 
+# For the save you could set "save" variables equal to the real variables
+
 import random
 
 class player:
@@ -134,5 +137,6 @@ text_1()
 text_2()
 stat_assignment()
 text_3()
+
 
 print(p1)
